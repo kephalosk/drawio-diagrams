@@ -1,0 +1,274 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="junI6k8-A8SnNjYdRoDa">
+    <mxGraphModel dx="1345" dy="921" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-52" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-53" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-54" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-55" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-56" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-57" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-58" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-59" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-60" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-61" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Exam 1Z0-831: Java SE 25 Developer Professional" vertex="1">
+          <mxGeometry height="40" width="160" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-42" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-43" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Handling Date, Time, Text, Numeric and Boolean Values" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-45" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-3" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Implementing Program Flow Control Using Decision and Looping Constructs" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-44" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-4" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-46" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-4" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Applying Object-Oriented Principles in Java Programs" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-51" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Implementing Exception Handling in Java Applications" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-40" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-41" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Using Arrays and Collections to Store and Retrieve Data" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-38" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-39" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-7" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Processing Data Using Streams and Lambda Expressions" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-63" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-8" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Packaging and Deploying Java Code" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-62" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-9" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Implementing Multithreading for Concurrent Code Execution" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-47" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-10" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Performing Input and Output Operations Using the Java I/O API" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-48" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-11" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Developing Applications with Localization Support" vertex="1">
+          <mxGeometry height="40" width="160" x="240" y="1960" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 1 Kickstarter for Beginners" vertex="1">
+          <mxGeometry height="40" width="240" x="760" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 2 Working With Java Primitive Data Types" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 3 Working with Arrays" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 4 Using Loop Constructs" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 5 Utilizing Java Object-Oriented Approach" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 6 Creating and Using Methods" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 6 Creating and Using Methods" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 7 Encapsulation" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 8 Using Enums" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="﻿Chapter 9 Using Records" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 10 Using Operators" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 11 Working with String APIs" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 12 Controlling Program Flow" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 13 Implementing Inheritance" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 14 Creating and Using interfaces" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 15 Handling Exceptions" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 16 Understanding Generics" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 17 Lambda Expressions and Method References" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Chapter 18 Collections API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 19 Using Java I/O API" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 20 Managing concurrent code execution" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 21 Streams" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 22 Date and Time API" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1800" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 23 Using Modules" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chapter 24 Implementing Localization" vertex="1">
+          <mxGeometry height="40" width="240" x="440" y="1960" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-90" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-64" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-89" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-92" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-64" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-91" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1 Key points in OOP" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.2 Why is something so" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.3 Declaration and Definition" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.4 Object and Reference" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="﻿1.5 static and instance" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.6 Stack and Heap" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-73" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-72" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-75" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-74" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-77" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-76" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-79" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-78" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-81" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-80" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-83" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-85" edge="1" parent="1" source="au5VIEAhwMIfPGzVOf2_-71" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="au5VIEAhwMIfPGzVOf2_-84" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.7 Conventions" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="temporary iterativ variable names: i,j,k" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;class names Pascal Case&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="packages names lowercase" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="variables underscore kebab case" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="constants upper case" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="semantic naming" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="package names reverse domain" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-86" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.8 Nomenclature" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.9 Java Identifiers" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-88" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.10 Writing, Compiling, and Executing Java programs" vertex="1">
+          <mxGeometry height="40" width="240" x="1080" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-89" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1.1 A matter of perspective" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="au5VIEAhwMIfPGzVOf2_-91" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1.1.2 API" vertex="1">
+          <mxGeometry height="40" width="240" x="1400" y="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
